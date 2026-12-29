@@ -116,7 +116,7 @@ export function ambience() {
       const delta = Math.abs(d - previous);
       if (delta >= 0.77) {
         previous = d;
-        if (delta < 2.2 && !/扶梯|快线|索塔|弯|大道/.test(where)) step();
+        if (delta < 2.2 && !/扶梯|快线下站|索塔|弯|大道/.test(where)) step();
       }
     },
   };
