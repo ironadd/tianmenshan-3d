@@ -1,8 +1,11 @@
-# 天门山 · 张家界
+# 天门山 · 张家界 ｜ Tianmen Mountain
 
-[在线游览](https://ironadd.github.io/tianmenshan-3d/)　[下载 Blender 与 GLB 模型](https://github.com/ironadd/tianmenshan-3d/releases/latest/download/tianmenshan-3d-models.zip)
+**[在线游览 · Live tour ↗](https://ironadd.github.io/tianmenshan-3d/)**　·　[模型下载 · Blender + GLB](https://github.com/ironadd/tianmenshan-3d/releases/latest/download/tianmenshan-3d-models.zip)　·　[山河入境 · Explore China in 3D](https://ironadd.github.io/)
 
-![天门洞开，使用项目的 Blender 场景渲染](docs/preview.jpg)
+乘索道、登 999 级台阶穿过天门洞，俯看玻璃栈道和通天大道。<br>
+[Take the cable car](https://ironadd.github.io/tianmenshan-3d/#cable/walk/4/0) to the foot of the 999 steps leading through Tianmen Cave. Continue to the glass walkway or follow the 99 bends of the mountain road.
+
+[![天门洞开，使用项目的 Blender 场景渲染](docs/preview.jpg)](https://ironadd.github.io/tianmenshan-3d/)
 
 从 [天门洞快线](https://ironadd.github.io/tianmenshan-3d/#cable/walk/4/0) 下站乘缆车上山，走完九百九十九级台阶，穿过南北通透的石灰岩洞。继续向上，可经七段穿山扶梯抵达山顶，再到[玻璃栈道](https://ironadd.github.io/tianmenshan-3d/#glass)低头看脚下的断崖。另有一条独立的[通天大道](https://ironadd.github.io/tianmenshan-3d/#ribbon/walk/6/0)沿公路爬升。
 
@@ -77,3 +80,21 @@ python tools/stone.py
 produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
 
 The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.
+
+## 下一站 · Where to next?
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="https://ironadd.github.io/zhangjiajie-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/zhangjiajie.webp" alt="张家界 · Zhangjiajie"><br><strong>张家界</strong><br><sub>Zhangjiajie</sub></a><br><a href="https://github.com/ironadd/zhangjiajie-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/huashan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/huashan.webp" alt="华山 · Mount Hua"><br><strong>华山</strong><br><sub>Mount Hua</sub></a><br><a href="https://github.com/ironadd/huashan-3d">源码 · Code</a></td>
+<td align="center" width="33%"><a href="https://ironadd.github.io/fanjingshan-3d/"><img width="235" src="https://raw.githubusercontent.com/ironadd/ironadd.github.io/main/assets/fanjingshan.webp" alt="梵净山 · Mount Fanjing"><br><strong>梵净山</strong><br><sub>Mount Fanjing</sub></a><br><a href="https://github.com/ironadd/fanjingshan-3d">源码 · Code</a></td>
+</tr>
+</table>
+
+**[山河入境 · 数字中国 3D 山河](https://ironadd.github.io/)**　·　[查找游线 · Find a route](https://ironadd.github.io/#routes)　·　[系列索引 · All 35 projects](https://github.com/ironadd/ironadd.github.io)
+
+---
+
+**[访问统计说明 · Privacy](https://ironadd.github.io/privacy.html)**　官方演示页只按日期和项目汇总浏览次数，不设置统计 Cookie。自行部署的副本不会上报。
+
+The official demo counts page views by day and project. No analytics cookies. Self-hosted copies do not report.
